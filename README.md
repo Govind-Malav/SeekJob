@@ -1,4 +1,4 @@
-# Hire Hub
+# Seek Job
 
 A comprehensive job seeking and posting platform that connects job seekers with recruiters.
 
