@@ -3,7 +3,7 @@
 A comprehensive job seeking and posting platform that connects job seekers with recruiters.
 
 🔗 **Live URLs:**
-- Frontend: [https://hire-hub-client-gqyb.vercel.app/](https://hire-hub-client-gqyb.vercel.app/)
+- Frontend: [hire-hub-client-gqyb.vercel.app](hire-hub-client-gqyb.vercel.app)
 - Backend: [https://hire-hub-u45i.onrender.com](https://hire-hub-u45i.onrender.com)
 
 > **Important Note:** We're using free-tier servers which may need a warm-up:
