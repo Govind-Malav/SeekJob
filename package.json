@@ -1,0 +1,13 @@
+{
+  "name": "hire_hub-main",
+  "version": "1.0.0",
+  "description": "A comprehensive job seeking and posting platform that connects job seekers with recruiters.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
